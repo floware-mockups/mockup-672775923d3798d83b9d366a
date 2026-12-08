@@ -1,0 +1,304 @@
+{
+  "title": "Gestione attestazioni di inutilizzabilità dei veicoli",
+  "description": "Gestisci le domande, le verifiche, le scadenze e il rilascio delle attestazioni necessarie alla rottamazione. I dati e i nomi sono inventati.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "pratiche-in-ingresso",
+      "title": "Pratiche in ingresso",
+      "description": "Controlla le domande, lo stato e le scadenze entro 30 giorni. La ricerca e i filtri sono disponibili nell’elenco.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "6"
+        },
+        {
+          "label": "In scadenza entro 7 giorni",
+          "value": "2"
+        },
+        {
+          "label": "In attesa di perizia",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Tipo",
+        "Zona",
+        "Agente",
+        "Data",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "PL-2026-041",
+          "Attestazione di inutilizzabilità",
+          "Borgo delle Vele",
+          "Agente Lumo",
+          "03/06/2026",
+          "Da verificare"
+        ],
+        [
+          "PL-2026-042",
+          "Attestazione di inutilizzabilità",
+          "Piana dei Nubi",
+          "Agente Vela",
+          "05/06/2026",
+          "Verifica in corso"
+        ],
+        [
+          "PL-2026-043",
+          "Attestazione di inutilizzabilità",
+          "Riva delle Lanterne",
+          "Agente Nubi",
+          "08/06/2026",
+          "Perizia richiesta"
+        ],
+        [
+          "PL-2026-044",
+          "Attestazione di inutilizzabilità",
+          "Borgo delle Vele",
+          "Agente Lumo",
+          "10/06/2026",
+          "Da verificare"
+        ],
+        [
+          "PL-2026-045",
+          "Attestazione di inutilizzabilità",
+          "Colle dei Salici",
+          "Agente Vela",
+          "12/06/2026",
+          "Verifica in corso"
+        ],
+        [
+          "PL-2026-046",
+          "Attestazione di inutilizzabilità",
+          "Piana dei Nubi",
+          "Agente Nubi",
+          "14/06/2026",
+          "In attesa di documenti"
+        ],
+        [
+          "PL-2026-047",
+          "Attestazione di inutilizzabilità",
+          "Riva delle Lanterne",
+          "Agente Lumo",
+          "16/06/2026",
+          "Da verificare"
+        ],
+        [
+          "PL-2026-048",
+          "Attestazione di inutilizzabilità",
+          "Colle dei Salici",
+          "Agente Vela",
+          "18/06/2026",
+          "Verifica in corso"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Tipo",
+        "Zona",
+        "Agente",
+        "Data",
+        "Stato"
+      ]
+    },
+    {
+      "id": "verifiche-e-scadenze",
+      "title": "Verifiche e scadenze",
+      "description": "Tieni sotto controllo gli accertamenti da fare, le perizie e i termini delle domande.",
+      "metrics": [
+        {
+          "label": "Controlli da fare",
+          "value": "4"
+        },
+        {
+          "label": "Scadenze entro 7 giorni",
+          "value": "2"
+        },
+        {
+          "label": "Perizie in attesa",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Controllo da fare",
+        "Agente",
+        "Data",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "PL-2026-041",
+          "Verificare fermo amministrativo",
+          "Agente Lumo",
+          "03/06/2026",
+          "03/07/2026",
+          "Da avviare"
+        ],
+        [
+          "PL-2026-042",
+          "Controllare condizioni del veicolo",
+          "Agente Vela",
+          "05/06/2026",
+          "05/07/2026",
+          "In corso"
+        ],
+        [
+          "PL-2026-043",
+          "Attendere esito perizia",
+          "Agente Nubi",
+          "08/06/2026",
+          "Da definire",
+          "In attesa"
+        ],
+        [
+          "PL-2026-044",
+          "Verificare fermo amministrativo",
+          "Agente Lumo",
+          "10/06/2026",
+          "10/07/2026",
+          "Da avviare"
+        ],
+        [
+          "PL-2026-045",
+          "Controllare condizioni del veicolo",
+          "Agente Vela",
+          "12/06/2026",
+          "12/07/2026",
+          "In corso"
+        ],
+        [
+          "PL-2026-046",
+          "Richiedere documenti mancanti",
+          "Agente Nubi",
+          "14/06/2026",
+          "14/07/2026",
+          "In attesa"
+        ],
+        [
+          "PL-2026-047",
+          "Verificare fermo amministrativo",
+          "Agente Lumo",
+          "16/06/2026",
+          "15/07/2026",
+          "Da avviare"
+        ],
+        [
+          "PL-2026-048",
+          "Controllare condizioni del veicolo",
+          "Agente Vela",
+          "18/06/2026",
+          "17/07/2026",
+          "In corso"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Controllo da fare",
+        "Agente",
+        "Data",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "attestazioni-rilasciate",
+      "title": "Attestazioni rilasciate",
+      "description": "Consulta le pratiche chiuse e le attestazioni emesse, con data e stato finale.",
+      "metrics": [
+        {
+          "label": "Attestazioni rilasciate",
+          "value": "5"
+        },
+        {
+          "label": "Pratiche chiuse questo mese",
+          "value": "3"
+        },
+        {
+          "label": "In attesa di ritiro",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Esito",
+        "Data chiusura",
+        "Attestazione",
+        "Stato finale"
+      ],
+      "rows": [
+        [
+          "PL-2026-033",
+          "Idoneo alla rottamazione",
+          "02/06/2026",
+          "AT-2026-033",
+          "Chiusa"
+        ],
+        [
+          "PL-2026-034",
+          "Idoneo alla rottamazione",
+          "04/06/2026",
+          "AT-2026-034",
+          "In attesa di ritiro"
+        ],
+        [
+          "PL-2026-035",
+          "Idoneo alla rottamazione",
+          "06/06/2026",
+          "AT-2026-035",
+          "Chiusa"
+        ],
+        [
+          "PL-2026-036",
+          "Idoneo alla rottamazione",
+          "09/06/2026",
+          "AT-2026-036",
+          "In attesa di ritiro"
+        ],
+        [
+          "PL-2026-037",
+          "Idoneo alla rottamazione",
+          "11/06/2026",
+          "AT-2026-037",
+          "Chiusa"
+        ],
+        [
+          "PL-2026-038",
+          "Idoneo alla rottamazione",
+          "13/06/2026",
+          "AT-2026-038",
+          "Chiusa"
+        ],
+        [
+          "PL-2026-039",
+          "Idoneo alla rottamazione",
+          "15/06/2026",
+          "AT-2026-039",
+          "Chiusa"
+        ],
+        [
+          "PL-2026-040",
+          "Idoneo alla rottamazione",
+          "17/06/2026",
+          "AT-2026-040",
+          "In attesa di ritiro"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Esito",
+        "Data chiusura",
+        "Attestazione",
+        "Stato finale"
+      ]
+    }
+  ],
+  "theme": {
+    "palette": "blu-notte",
+    "fonts": "istituzionale"
+  }
+}
